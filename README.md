@@ -1,56 +1,67 @@
-DVLD - Driving & Vehicle Licensing Department System (Still Under Development)
+🚗 Driving License Management System (Desktop)
 
-A comprehensive desktop application designed to automate and manage the operations of a national driving and vehicle licensing department. This system streamlines the process of applying for, testing, and issuing driving licenses while maintaining a rigorous audit trail of person and user data.
-🚀 Overview
+A comprehensive and secure Driving License Management System built with C# (.NET Framework) and Windows Forms, utilizing SQL Server for data management. This system streamlines license applications, test scheduling, issuance, renewals, and user management, ensuring data integrity, security, and scalability with a 3-tier architecture.
+🛠️ Technologies & Architecture
 
-The DVLD project is a robust management solution built to handle complex business rules associated with driving regulations. It manages everything from initial person registration and vision tests to the issuance of international licenses and the management of detained licenses.
-✨ Key Features
-👤 Person & User Management
+    Tech Stack: C# (.NET), ADO.NET, SQL Server
 
-    Centralized Registry: Manage personal details (National ID, contact info, photos) for all applicants.
+    Architecture: Monolithic 3-Tier (Database, Business Logic, Presentation)
 
-    RBAC (Role-Based Access Control): Secure login system with different permission levels for administrators and clerks.
+    Database: 14+ normalized tables optimized for performance
 
-📝 Application Processing
+    Security: Input validation, transaction handling, and secure authentication
 
-    License Classes: Support for various license types (Small Bus, Heavy Truck, Motorcycle, etc.).
+🚀 Key Features
+1️⃣ User & Person Management
 
-    Application Tracking: Monitor the status of applications (New, Cancelled, Completed).
+    👤 Person Management (Applicants & License Holders)
 
-    Dynamic Fees: Automated calculation of application and test fees.
+        Registration & Profile Management: Stores applicant details (National ID, name, contact info, and photos).
 
-🧪 Testing System
+        License Status Tracking: Real-time retrieval of license details (active, suspended, expired).
 
-    Three-Tier Evaluation: Integrated management for Vision Tests, Written Tests, and Practical Street Tests.
+        History & Transactions: Full records of every application, payment, and test result.
 
-    Appointment Scheduling: Manage test slots and retake attempts.
+    🔑 User Management (System Operators & Roles)
 
-🪪 License Management
+        Activity Logging: Tracks user interactions with sensitive licensing data.
 
-    Issue/Renew: Logic for issuing first-time licenses and renewing expired ones.
+        Secure Authentication: Ensures only authorized personnel access administrative functions.
 
-    Replacement: Handle "Lost" or "Damaged" license requests.
+2️⃣ License Application & Processing
 
-    International Licenses: Issue international permits based on valid local licenses.
+    ✔️ Supports New Local Licenses, International Permits, Renewals, and Replacements (Lost/Damaged).
 
-    Detain/Release: System for flagging and releasing licenses based on legal violations.
+    ✔️ Automated eligibility checks for age, existing licenses, and pending applications.
 
-🛠️ Tech Stack
+    ✔️ Dynamic fee calculation based on license category and service type.
 
-    Language: C# / .NET Framework
+    ✔️ Detain & Release module for managing license suspensions and fine collections.
 
-    Database: Microsoft SQL Server
+3️⃣ Driving Test Scheduling & Management
 
-    Architecture: 3-Tier Architecture (Data Access, Business Logic, and UI Layers)
+    📝 Three-Stage Evaluation: Integrated management for Vision, Theory, and Practical Street tests.
 
-    UI: Windows Forms (WinForms)
+    📅 Automated Scheduling based on availability and previous test results.
 
-📸 System Workflow
+    🔄 Rescheduling & Re-takes for failed tests with dedicated application tracking.
 
-    Person Registration: Ensure the applicant exists in the system.
+    👨‍🏫 Examiner Access for secure result entry and verification.
 
-    Application: Create a New Local Driving License Application.
+4️⃣ License Issuance & Management
 
-    Tests: Pass Vision, Written, and Street tests in sequence.
+    🏷 Auto-generated Licenses with unique numbers, specific categories, and calculated expiry dates.
 
-    Issuance: System generates the license and records the driver's history.
+    🔎 Verification System for checking driver history and license validity.
+
+    ⚡ Optimized Database Queries using stored procedures and indexing.
+
+    🔒 Transaction Handling to ensure atomic processing of payments and issuance.
+
+📌 Why This System?
+
+    ✅ Eliminates manual paperwork, reducing errors and processing time.
+
+    ✅ Improves efficiency by automating the complex licensing workflow.
+
+    ✅ Ensures data security with robust access control and 3-tier separation
